@@ -43,7 +43,7 @@ export const siteConfig = {
 
   // ─── Homelab Status ───────────────────────────────────────
   homelab: {
-    statusUrl: 'https://nas.tail91877.ts.net/public-status/status.json',
+    statusUrl: import.meta.env.PUBLIC_HOMELAB_STATUS_URL ?? '',
   },
 
   // ─── Features (toggle on/off) ────────────────────────────

@@ -40,3 +40,4 @@ jobs:
         run: npm run build
         env:
           CI: ''
+          PUBLIC_HOMELAB_STATUS_URL: ${{ vars.PUBLIC_HOMELAB_STATUS_URL }}
